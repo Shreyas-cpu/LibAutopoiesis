@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collaborative Conversational AI [Login Form 1]</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="login.js" defer></script>
+</head>
+
+<body>
+  <div class="container">
+    <div class="info">
+      <h1>Collaborative Conversational AI</h1>
+      <br><br>
+      <p>Collaborative Conversational AI is a platform designed to enhance team collaboration through AI-supported group chat services. Our solution integrates cutting-edge technologies to facilitate smooth communication and efficient project management within teams.
+        <br><br>
+        Powered by OpenAI's API, our AI component can answer users' questions, offering real-time support and insights to aid in project development. Whether you need quick answers or detailed explanations, our AI is here to help.
+        <br><br>
+        We also prioritize security and seamless user experience by leveraging Google Firebase for authentication. This ensures that all team members can securely log in and access their projects, knowing their data is protected.
+        <br><br>
+        Join us in transforming the way teams collaborate and achieve more with the power of AI!</p>
+    </div>
+
+    <div class="box">
+      <form method="post">
+        <h1>Login</h1>
+        <div class="input-field">
+          <input type="text" id="email" required> <!-- Added id -->
+          <label>Enter your email :</label>
+        </div>
+        <div class="input-field">
+          <input type="password" id="password" required> <!-- Added id -->
+          <label>Enter your password :</label>
+        </div>
+        <div class="forget">
+          <label for="remember">
+            <input type="checkbox" id="remember">
+            <p>Remember me</p>
+          </label>
+          <a href="#">Forgot password?</a>
+        </div>
+        <button type="button" id="submit">Log In</button> <!-- Changed type to button and added id -->
+        <div class="register">
+          <p>Don't have an account? <a href="register1.html">Register</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

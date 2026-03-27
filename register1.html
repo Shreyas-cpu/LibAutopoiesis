@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Collaborative Conversational AI [Registration Page]</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="register.js" deref></script>
+</head>
+<body>
+  <div class="box">
+    <form method="post" id="registerForm">
+      <h1>Register</h1>
+      <div class="input-field">
+        <input type="text" id="name" required onkeyup="checkFields()">
+        <label>Enter your name :</label>
+      </div>
+
+      <div class="input-field">
+        <input type="email" id="email" required onkeyup="checkFields()">
+        <label>Enter your email :</label>
+      </div>
+      
+      <div class="input-field">
+        <input type="password" id="password" required onkeyup="checkFields()">
+        <label>Enter your password :</label>
+      </div>
+      <br>
+      <button type="submit" id="submit">Register</button>
+      <div class="login">
+        <br><br>
+        <p>Already have an account? <a href="index.html">Log In</a></p>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
